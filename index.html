@@ -1,0 +1,592 @@
+l<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>International Volunteering Competition (IVC)</title>
+<meta name="description" content="International Volunteering Competition — local action, global recognition.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">
+      <img src="assets/logo.png" alt="IVC logo" class="nav-logo">
+      <span class="nav-brand-text" id="navBrandText">IVC</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#challenge" class="nav-link">Challenge</a>
+      <a href="#eligibility" class="nav-link">Eligibility</a>
+      <a href="#timeline" class="nav-link">Timeline</a>
+      <a href="#judging" class="nav-link">Judging</a>
+      <a href="#recognition" class="nav-link">Recognition</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#" class="nav-cta" id="navRegisterBtn">Register</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="assets/hero.jpg" alt="" class="hero-photo">
+      <div class="hero-overlay"></div>
+      <svg class="hero-lines" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M -50 650 Q 300 550 600 620 T 1250 560" />
+        <path d="M -50 720 Q 350 640 700 700 T 1250 660" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow" id="heroEyebrow">IVC · 2026</p>
+      <h1 id="heroTitle">International Volunteering<br>Competition</h1>
+      <p class="hero-tagline" id="heroTagline">Local action. Global recognition.</p>
+
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="countdown-unit"><span class="countdown-num" id="cdDays">00</span><span class="countdown-label">Days</span></div>
+        <div class="countdown-unit"><span class="countdown-num" id="cdHours">00</span><span class="countdown-label">Hours</span></div>
+        <div class="countdown-unit"><span class="countdown-num" id="cdMinutes">00</span><span class="countdown-label">Minutes</span></div>
+        <div class="countdown-unit"><span class="countdown-num" id="cdSeconds">00</span><span class="countdown-label">Seconds</span></div>
+      </div>
+      <p class="countdown-caption">until registration closes — 10 August 2026</p>
+
+      <div class="hero-actions">
+        <a href="https://forms.gle/5uWoYf3CUXbYJgRe9" class="btn btn-primary" id="heroRegisterBtn">Register Now</a>
+        <a href="#timeline" class="btn btn-secondary">See How It Works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHALLENGE FOCUS ============ -->
+  <section class="section section-light" id="challenge">
+    <div class="container">
+      <p class="section-eyebrow">The Challenge</p>
+      <h2 id="challengeTitle">Challenge title</h2>
+      <div class="challenge-body" id="challengeBody"></div>
+    </div>
+  </section>
+
+  <!-- ============ ELIGIBILITY ============ -->
+  <section class="section section-dark-accent" id="eligibility">
+    <div class="container">
+      <p class="section-eyebrow section-eyebrow-onaccent">Eligibility</p>
+      <h2 class="onaccent">Who can take part</h2>
+      <div class="eligibility-grid" id="eligibilityGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="section section-light" id="timeline">
+    <div class="container">
+      <p class="section-eyebrow">Timeline</p>
+      <h2>Four phases, one route</h2>
+      <div class="timeline-wrap" id="timelineWrap"></div>
+    </div>
+  </section>
+
+  <!-- ============ JUDGING ============ -->
+  <section class="section section-white" id="judging">
+    <div class="container">
+      <p class="section-eyebrow">Judging Criteria</p>
+      <h2>How entries are scored</h2>
+      <div class="judging-chart" id="judgingChart"></div>
+      <div class="judging-warning" id="judgingWarning"></div>
+    </div>
+  </section>
+
+  <!-- ============ RECOGNITION ============ -->
+  <section class="section section-dark-accent" id="recognition">
+    <div class="container">
+      <p class="section-eyebrow section-eyebrow-onaccent">Recognition</p>
+      <h2 class="onaccent">What you will gain?</h2>
+      <p class="recognition-intro onaccent-sub">IVC rewards with proof of impact — certificates and medals that top performers carry with them.</p>
+      <div class="recognition-grid" id="recognitionGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO REGISTER ============ -->
+  <section class="section section-light" id="register">
+    <div class="container">
+      <p class="section-eyebrow">How to Register</p>
+      <h2>Three steps to start</h2>
+      <div class="register-steps">
+        <div class="register-step">
+          <span class="register-step-num">1</span>
+          <h3>Fill the form</h3>
+          <p>Complete the registration form with your details.</p>
+        </div>
+        <div class="register-step">
+          <span class="register-step-num">2</span>
+          <h3>Confirm eligibility</h3>
+          <p>We confirm your age and eligibility for this year's competition.</p>
+        </div>
+        <div class="register-step">
+          <span class="register-step-num">3</span>
+          <h3>Get started</h3>
+          <p>Receive your confirmation and start planning your project.</p>
+        </div>
+      </div>
+      <div class="register-cta-wrap">
+        <a href="#" class="btn btn-primary btn-large" id="registerStepBtn">Register Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-white" id="faq">
+    <div class="container container-narrow">
+      <p class="section-eyebrow">FAQ</p>
+      <h2>Common questions</h2>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-light" id="contact">
+    <div class="container container-narrow contact-block">
+      <p class="section-eyebrow">Organizers</p>
+      <h2 id="organizerName">Organizer</h2>
+      <p class="contact-line">Questions? Reach out any time.</p>
+      <a class="contact-email" id="contactEmail" href="#"></a>
+      <div class="social-row" id="socialRow"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="IVC logo" class="footer-logo">
+      <div>
+        <p class="footer-name" id="footerName">IVC</p>
+        <p class="footer-tagline" id="footerTagline">Local action. Global recognition.</p>
+      </div>
+    </div>
+
+    <nav class="footer-links">
+      <a href="#challenge">Challenge</a>
+      <a href="#eligibility">Eligibility</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#judging">Judging</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-social" id="footerSocial"></div>
+  </div>
+  <div class="container footer-bottom">
+    <p id="footerNote"></p>
+  </div>
+</footer>
+
+<script>
+/* ===== EDITABLE CONTENT — see comments below ===== */
+/* =====================================================================
+   IVC WEBSITE — CONTENT CONFIG
+   -----------------------------------------------------------------
+   Edit ONLY this file to change any text, dates, or links on the site.
+   Everything here gets injected into the page by script.js.
+   Do not edit index.html or styles.css unless you want to change
+   layout/design — all copy lives here.
+   ===================================================================== */
+
+window.IVC_CONFIG = {
+
+  // ---- Brand ----
+  competitionName: "International Volunteering Competition",
+  shortName: "IVC",
+  tagline: "Local action. Global recognition.",
+
+  // ---- Key dates ----
+  registrationDeadlineISO: "2026-08-10T23:59:59", // used by the countdown timer
+
+  // ---- Calls to action ----
+  // Paste your real Google Form / Tally / Typeform link below when ready.
+  registrationUrl: "https://forms.gle/5uWoYf3CUXbYJgRe9",
+
+  // ---- Challenge Focus ----
+  // Placeholder theme — swap this out any time for your real challenge copy.
+  challengeTitle: "This Year's Challenge: Community Impact Sprint",
+  challengeParagraphs: [
+    "Every participant identifies one real, unmet need in their own community — something small enough to act on alone or in a small team, but meaningful enough to leave a lasting mark.",
+    "Over the Execution phase, you design and carry out a short volunteering project that addresses that need: a clean-up, a donation drive, a tutoring initiative, an awareness campaign, a digital project for an underserved group — the format is yours to choose.",
+    "What matters is the outcome. Judges are looking for real people helped, honest documentation of what you did, and evidence that you made the most of the time and resources you had."
+  ],
+
+  // ---- Eligibility ----
+  eligibility: [
+    { label: "Age", detail: "16–21 years old by August 2026" },
+    { label: "Nationality", detail: "Open to all nationalities — anywhere in the world" }
+  ],
+
+  // ---- Timeline ----
+  timeline: [
+    {
+      phase: "Registration",
+      dates: "15 Jul – 10 Aug 2026",
+      detail: "Apply through the registration form."
+    },
+    {
+      phase: "Execution",
+      dates: "11 Aug – 15 Aug 2026",
+      detail: "Do your volunteer work, log your results, and capture evidence."
+    },
+    {
+      phase: "Submission",
+      dates: "16 Aug – 18 Aug 2026",
+      detail: "Submit your results, stats, and photo/video evidence."
+    },
+    {
+      phase: "Results",
+      dates: "Early – late September 2026",
+      detail: "Winners are announced."
+    }
+  ],
+
+  // ---- Judging criteria (weights must total 100) ----
+  judging: [
+    { label: "Impact & Scale", weight: 50, detail: "People helped, tangible outcomes." },
+    { label: "Quality of Evidence", weight: 25, detail: "Before/after media, verification letters." },
+    { label: "Effort & Resourcefulness", weight: 15, detail: "Logistics, overcoming obstacles, execution quality (incl. digital projects)." },
+    { label: "Creativity", weight: 10, detail: "Innovative approaches to community impact." }
+  ],
+  judgingWarning: "Cheating or rule violations result in automatic disqualification.",
+
+  // ---- Recognition (no cash prizes) ----
+  recognition: [
+    {
+      title: "Certificate of Achievement",
+      detail: "Awarded to every participant who completes and submits a qualifying entry."
+    },
+    {
+      title: "Gold, Silver & Bronze Medals",
+      detail: "Awarded to the top-performing participants, based on the judging criteria."
+    },
+    {
+      title: "Top Performer Certificates",
+      detail: "Special recognition certificates for the highest-scoring entries."
+    }
+  ],
+
+  // ---- FAQ ----
+  faq: [
+    {
+      q: "Who can join?",
+      a: "Anyone aged 16–21 by August 2026, from any nationality, can take part."
+    },
+    {
+      q: "Is there a fee?",
+      a: "There is no fee required. The competition is fully free for all students."
+    },
+    {
+      q: "What counts as valid evidence?",
+      a: "Clear before/after photos or videos of your project, plus any verification letters (e.g. from an organization, school, or community leader) that confirm the work took place (If available)."
+    },
+    {
+      q: "Can I work in a team or only solo?",
+      a: "You can compete individually or form a team up to 4 participants"
+    },
+    {
+      q: "What happens if I miss a deadline?",
+      a: "The competition runs on the fixed timeline above. Entries submitted after 18 August 2026 cannot be considered, so plan your evidence collection early."
+    }
+  ],
+
+  // ---- Organizer / Contact ----
+  organizerName: "Obour Athar Club",
+  contactEmail: "obour.athar.club@atherinitiative.org",
+  socialLinks: {
+    instagram: "https://www.instagram.com/the.ivc?igsh=bGF1cnlzM2JlYTg=",
+    whatsapp: "https://whatsapp.com/channel/0029VbDOX0942Dcdfw3KQ623",
+    telegram: "https://t.me/+JQRANEpcW2c3ZmZk"
+  },
+
+  // ---- Footer ----
+  footerNote: "IVC by " // + organizerName is appended automatically
+};
+
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const cfg = window.IVC_CONFIG;
+  if (!cfg) { console.error('IVC_CONFIG missing — check config.js is loaded before script.js'); return; }
+
+  /* ---------------------------------------------------------------
+     BASIC TEXT / LINK INJECTION
+  --------------------------------------------------------------- */
+  document.title = `${cfg.competitionName} (${cfg.shortName})`;
+  setText('navBrandText', cfg.shortName);
+  setText('heroEyebrow', `${cfg.shortName} · 2026`);
+  document.getElementById('heroTitle').innerHTML = cfg.competitionName.replace(/ /g, ' ');
+  setText('heroTagline', cfg.tagline);
+  setText('footerName', cfg.shortName);
+  setText('footerTagline', cfg.tagline);
+  setText('organizerName', cfg.organizerName);
+
+  const email = document.getElementById('contactEmail');
+  email.textContent = cfg.contactEmail;
+  email.href = `mailto:${cfg.contactEmail}`;
+
+  const footerNoteEl = document.getElementById('footerNote');
+  footerNoteEl.textContent = `© ${new Date().getFullYear()} ${cfg.footerNote}${cfg.organizerName}`;
+
+  [document.getElementById('navRegisterBtn'),
+   document.getElementById('heroRegisterBtn'),
+   document.getElementById('registerStepBtn')].forEach(btn => {
+    if (btn) btn.href = cfg.registrationUrl;
+  });
+
+  /* ---------------------------------------------------------------
+     CHALLENGE FOCUS
+  --------------------------------------------------------------- */
+  setText('challengeTitle', cfg.challengeTitle);
+  const challengeBody = document.getElementById('challengeBody');
+  challengeBody.innerHTML = cfg.challengeParagraphs.map(p => `<p>${p}</p>`).join('');
+
+  /* ---------------------------------------------------------------
+     ELIGIBILITY
+  --------------------------------------------------------------- */
+  const eligIcons = {
+    "Age": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>`,
+    "Nationality": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-6-4-9s1.5-6.4 4-9z"/></svg>`
+  };
+  const eligGrid = document.getElementById('eligibilityGrid');
+  eligGrid.innerHTML = cfg.eligibility.map(item => `
+    <div class="eligibility-card reveal">
+      <div class="elig-icon">${eligIcons[item.label] || ''}</div>
+      <h3>${item.label}</h3>
+      <p>${item.detail}</p>
+    </div>
+  `).join('');
+
+  /* ---------------------------------------------------------------
+     TIMELINE  (flight-route motif)
+  --------------------------------------------------------------- */
+  const timelineWrap = document.getElementById('timelineWrap');
+  const n = cfg.timeline.length;
+  // build a route svg path that dips/rises between stops, echoing a flight path
+  let routePath = 'M 0 30';
+  for (let i = 1; i < n; i++) {
+    const x1 = ((i - 0.5) / n) * 100;
+    const x2 = (i / n) * 100;
+    const dip = i % 2 === 0 ? 10 : 50;
+    routePath += ` Q ${x1} ${dip} ${x2} 30`;
+  }
+  timelineWrap.innerHTML = `
+    <div class="timeline-route">
+      <svg class="timeline-route-svg" viewBox="0 0 100 60" preserveAspectRatio="none">
+        <path d="${routePath}" vector-effect="non-scaling-stroke"/>
+      </svg>
+      ${cfg.timeline.map(t => `
+        <div class="timeline-stop reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-dates">${t.dates}</div>
+          <h3>${t.phase}</h3>
+          <p>${t.detail}</p>
+        </div>
+      `).join('')}
+    </div>
+  `;
+
+  /* ---------------------------------------------------------------
+     JUDGING CHART
+  --------------------------------------------------------------- */
+  const judgingChart = document.getElementById('judgingChart');
+  judgingChart.innerHTML = cfg.judging.map(row => `
+    <div class="judging-row reveal">
+      <div class="judging-row-top">
+        <span class="judging-label">${row.label}</span>
+        <span class="judging-pct">${row.weight}%</span>
+      </div>
+      <div class="judging-track">
+        <div class="judging-fill" data-weight="${row.weight}"></div>
+      </div>
+      <p class="judging-detail">${row.detail}</p>
+    </div>
+  `).join('');
+  setText('judgingWarning', cfg.judgingWarning);
+
+  /* ---------------------------------------------------------------
+     RECOGNITION
+  --------------------------------------------------------------- */
+  const recIcons = [
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M9 14l1.5 1.5L15 11"/></svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 7 21l5-2.5L17 21l-2-7.5"/></svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.4L21 9.3l-4.5 4.2 1.1 6L12 16.8 6.4 19.5l1.1-6L3 9.3l6.4-.9L12 3z"/></svg>`
+  ];
+  const recGrid = document.getElementById('recognitionGrid');
+  recGrid.innerHTML = cfg.recognition.map((r, i) => `
+    <div class="recognition-card reveal">
+      <div class="rec-icon">${recIcons[i % recIcons.length]}</div>
+      <h3>${r.title}</h3>
+      <p>${r.detail}</p>
+    </div>
+  `).join('');
+
+  /* ---------------------------------------------------------------
+     FAQ
+  --------------------------------------------------------------- */
+  const faqList = document.getElementById('faqList');
+  faqList.innerHTML = cfg.faq.map((item, i) => `
+    <div class="faq-item reveal" data-index="${i}">
+      <button class="faq-question" aria-expanded="false">
+        <span>${item.q}</span>
+        <span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">${item.a}</div>
+      </div>
+    </div>
+  `).join('');
+
+  faqList.querySelectorAll('.faq-item').forEach(item => {
+    const btn = item.querySelector('.faq-question');
+    const answer = item.querySelector('.faq-answer');
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      // close all
+      faqList.querySelectorAll('.faq-item.open').forEach(openItem => {
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-answer').style.maxHeight = null;
+        openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---------------------------------------------------------------
+     SOCIAL LINKS (contact + footer)
+  --------------------------------------------------------------- */
+  const socialIcons = {
+    instagram: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>`,
+    whatsapp: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l1.3-3.9A8 8 0 1 1 8.9 19L4 20z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5" /></svg>`,
+    telegram: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 4 3 11l6 2 2 6 3-4 4 3 3-14z"/><path d="M9 13l9-6"/></svg>`
+  };
+  function buildSocialLinks() {
+    return Object.entries(cfg.socialLinks).map(([key, url]) => `
+      <a class="social-btn" href="${url}" target="_blank" rel="noopener" aria-label="${key}">
+        ${socialIcons[key] || ''}
+      </a>
+    `).join('');
+  }
+  document.getElementById('socialRow').innerHTML = buildSocialLinks();
+  document.getElementById('footerSocial').innerHTML = buildSocialLinks();
+
+  /* ---------------------------------------------------------------
+     COUNTDOWN TIMER
+  --------------------------------------------------------------- */
+  const deadline = new Date(cfg.registrationDeadlineISO).getTime();
+  function updateCountdown() {
+    const now = Date.now();
+    const diff = Math.max(0, deadline - now);
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    setText('cdDays', String(d).padStart(2, '0'));
+    setText('cdHours', String(h).padStart(2, '0'));
+    setText('cdMinutes', String(m).padStart(2, '0'));
+    setText('cdSeconds', String(s).padStart(2, '0'));
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  /* ---------------------------------------------------------------
+     MOBILE NAV TOGGLE
+  --------------------------------------------------------------- */
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open', isOpen);
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---------------------------------------------------------------
+     ACTIVE NAV LINK ON SCROLL
+  --------------------------------------------------------------- */
+  const sectionIds = ['challenge', 'eligibility', 'timeline', 'judging', 'recognition', 'faq', 'contact'];
+  const navLinkEls = Array.from(document.querySelectorAll('.nav-link'));
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const id = entry.target.id;
+      const link = navLinkEls.find(l => l.getAttribute('href') === `#${id}`);
+      if (!link) return;
+      if (entry.isIntersecting) {
+        navLinkEls.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  sectionIds.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) sectionObserver.observe(el);
+  });
+
+  /* ---------------------------------------------------------------
+     SCROLL REVEAL
+  --------------------------------------------------------------- */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  /* ---------------------------------------------------------------
+     JUDGING BAR ANIMATION (trigger fill width on view)
+  --------------------------------------------------------------- */
+  const barObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.width = entry.target.dataset.weight + '%';
+        barObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.judging-fill').forEach(el => barObserver.observe(el));
+
+  /* ---------------------------------------------------------------
+     helper
+  --------------------------------------------------------------- */
+  function setText(id, value) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  }
+});
+
+</script>
+</body>
+</html>
